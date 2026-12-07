@@ -1,0 +1,8 @@
+.backdrop {
+  background-color: var(--shadow);
+  border-radius: 5px;
+  width: fit-content;
+  height: fit-content;
+  position: relative;
+  z-index: 1;
+}

@@ -1,0 +1,25 @@
+.control-panel {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0.5rem 0;
+  gap: 3rem;
+
+  .control-panel__button {
+    background-color: var(--panel);
+
+    &:hover {
+      background-color: var(--control-hover);
+    }
+
+    &.button--active {
+      background-color: var(--control-hover);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+  }
+
+  @media screen and (max-width: "768px") {
+    justify-content: space-between;
+  }
+}

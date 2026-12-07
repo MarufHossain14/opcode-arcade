@@ -1,0 +1,57 @@
+.canvas {
+  display: block;
+  border-radius: 5px;
+  background-color: var(--screen);
+  aspect-ratio: 2/1;
+  image-rendering: pixelated;
+
+  &__frame {
+    padding: 0.5rem;
+    background: var(--shadow);
+    border-radius: 5px;
+    border: 2px solid var(--border);
+  }
+
+  &__container {
+    position: relative;
+  }
+
+  &__overlay {
+    border-radius: 5px;
+    position: absolute;
+    top: 0;
+    color: var(--text);
+    background-color: rgba(0, 0, 0, 0.45);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    &-content {
+      background-color: var(--panel);
+      border: 1px solid var(--border);
+      font-size: 1.1rem;
+      font-weight: bold;
+      padding: 0.875rem 1.25rem;
+      color: var(--text);
+      border-radius: 5px;
+      text-align: center;
+
+      .canvas__shortcut {
+        margin-top: 0.375rem;
+        font-size: 0.875rem;
+        color: var(--muted);
+        font-weight: 500;
+
+        kbd {
+          font-family: var(--mono);
+        }
+      }
+
+      @media screen and (max-width: "768px") {
+        padding: 0.8rem;
+        font-size: 1rem;
+      }
+    }
+  }
+}

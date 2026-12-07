@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+:root {
+  color-scheme: light;
+  --page: #ece7da;
+  --panel: #f9f4e8;
+  --panel-raised: #e8dfcb;
+  --border: #a69a80;
+  --text: #2e2b24;
+  --muted: #5f5545;
+  --accent: #a83e19;
+  --accent-ink: #fff9ec;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --display-font: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 500 1rem/1.45 "Barlow", sans-serif;
+}
+
+button { font: inherit; }
+a { color: inherit; }
+button, a { touch-action: manipulation; }
+button { user-select: none; -webkit-user-select: none; }
+h1, h2, p { margin: 0; }
+svg { flex: none; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}

@@ -1,0 +1,17 @@
+.keypad {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 0rem;
+  background: var(--shadow);
+  border-radius: 5px;
+
+  &__button {
+    font-family: var(--mono);
+    width: 3.5rem;
+    height: 3.5rem;
+
+    &--numeric {
+      background: var(--control-hover);
+    }
+  }
+}
